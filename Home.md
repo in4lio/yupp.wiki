@@ -1,1 +1,1 @@
-Welcome to the yup.py wiki!
+Welcome to yupp wiki!
