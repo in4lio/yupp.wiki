@@ -9,6 +9,7 @@
 `($cdr list)` | Tail of a list.
 `($dec a)` | Decrement `a - 1`.
 `($getslice seq start [end [step]])` | Slicing `seq[start:end:step]`.
+`($hex a)` | Convert an integer number to a hexadecimal numeral system.
 `($inc a)` | Increment `a + 1`.
 `($islist x)` | Check an argument is a list.
 `($lazy par)` | _Experimental_. Allow to get specific item of `__va_args__` or length of `__va_args__` in case `__va_args__` contains lambda.
@@ -17,8 +18,11 @@
 `($print ...)` | Print arguments to `<stdout>`.
 `($q str)` | Quote a string.
 `($range end)`<br>`($range start end [step])` | Create a list containing arithmetic progression.
+`($reduce function iterable[ initializer])` | Apply build-in function of two arguments cumulatively to the items of iterable, from left to right, so as to reduce the iterable to a single value.
 `($repr x)` | Return a string containing a printable representation of an argument.
+`($reversed list)` | Return a reversed list.
 `($str x)` | Return a string containing a nicely printable representation of an argument.
+`($sum list [start])` | Sums `start` and the items of a list from left to right and returns the total. `start` defaults to `0`.
 `($unq str)` | Unquote a string.
  | **Functions imported from Python `operator` module**
 `($add a b)` | Addition `a + b`.
