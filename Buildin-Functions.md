@@ -21,6 +21,7 @@
 `($reduce function iterable[ initializer])` | Apply build-in function of two arguments cumulatively to the items of iterable, from left to right, so as to reduce the iterable to a single value.
 `($repr x)` | Return a string containing a printable representation of an argument.
 `($reversed list)` | Return a reversed list.
+`($skip)` | Skip the rest of a text.
 `($str x)` | Return a string containing a nicely printable representation of an argument.
 `($sum list [start])` | Sums `start` and the items of a list from left to right and returns the total. `start` defaults to `0`.
 `($unq str)` | Unquote a string.
