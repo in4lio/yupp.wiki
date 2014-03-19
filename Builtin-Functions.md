@@ -11,6 +11,8 @@
 `($getslice seq start [end [step]])` | Slicing `seq[start:end:step]`.
 `($hex a)` | Convert an integer number to a hexadecimal numeral system.
 `($inc a)` | Increment `a + 1`.
+`($index list val)` | Return the lowest index in the list of the first item whose value is val. Return -1 on failure.
+`($rindex list val)` | Like `index` but find the highest index.
 `($isatom x)` | Check the argument is an atom or late-bounded variable.
 `($islist x)` | Check the argument is a list.
 `($lazy par)` | _Experimental_. Allow to get specific item of `__va_args__` or length of `__va_args__` in case `__va_args__` contains lambda.
@@ -35,7 +37,7 @@
 `($and_ a b)` | Bitwise And `a & b`.
 `($xor a b)` | Bitwise Exclusive Or `a ^ b`.
 `($invert a)` | Bitwise Inversion `~ a`.
-`($or_ a b)` | Bitwise Or `a | b`.
+`($or_ a b)` | Bitwise Or `a or b`.
 `($pow a b)` | Exponentiation `a ** b`.
 `($is_ a b)` | Identity `a is b`.
 `($is_not a b)` | Identity `a is not b`.
@@ -113,10 +115,8 @@
 `($capitalize word)` | Capitalize the first character of the argument.
 `($capwords s)` | Split the argument into words using `split`, capitalize each word using `capitalize`, and join the capitalized words using `join`. Note that this replaces runs of whitespace characters by a single space, and removes leading and trailing whitespace.
 `($expandtabs s tabsize)` | Expand tabs in a string, i.e. replace them by one or more spaces, depending on the current column and the given tab size. The column number is reset to zero after each newline occurring in the string. This doesn't understand other non-printing characters or escape sequences.
-`($find s sub [start [end]])` | Return the lowest index in s where the substring sub is found such that sub is wholly contained in `s[start:end]`. Return -1 on failure. Defaults for start and end and interpretation of negative values is the same as for slices.
+`($find s sub [start [end]])` | Return the lowest index in s where the substring sub is found such that sub is wholly contained in `s[start:end]`. Return -1 on failure. Defaults for start and end and interpretation of negative values is the same as for slices. Remember that in yupp quotes are the part of the string, use `($unq sub)` or ``(`sub)`` if sub is literal.
 `($rfind s sub [start [end]])` | Like `find` but find the highest index.
-`($index s sub [start [end]])` | Like `find` but raise ValueError when the substring is not found.
-`($rindex s sub [start [end]])` | Like `rfind` but raise ValueError when the substring is not found.
 `($count s sub [start [end]])` | Return the number of (non-overlapping) occurrences of substring sub in string `s[start:end]`. Defaults for start and end and interpretation of negative values is the same as for slices.
 `($lower s)` | Convert letters to lower case.
 `($maketrans from to)` | Return a translation table suitable for passing to `translate`, that will map each character in _from_ into the character at the same position in _to_; _from_ and _to_ must have the same length.
