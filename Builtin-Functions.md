@@ -1,4 +1,4 @@
-Various functions | Various functions
+              | Various functions
 ------------- | :-------------
 `($__FILE__)` | Name of the current preprocessed file.
 `($__OUTPUT_FILE__)` | Name of the output file.
@@ -27,7 +27,7 @@ Various functions | Various functions
 `($str x)` | Return a string containing a nicely printable representation of the argument.
 `($sum list [start])` | Sums `start` and the items of a list from left to right and returns the total. `start` defaults to `0`.
 `($unq str)` | Unquote a string.
- | **Functions imported from Python `operator` module**
+             | **Functions imported from Python `operator` module**
 `($add a b)` | Addition `a + b`.
 `($concat seq1 seq2)` | Concatenation `seq1 + seq2`.
 `($contains seq obj)` | Containment Test `obj in seq`.
@@ -58,7 +58,7 @@ Various functions | Various functions
 `($ne a b)` | Difference `a != b`.
 `($ge a b)` | Ordering `a >= b`.
 `($gt a b)` | Ordering `a > b`.
- | **Functions and constants imported from Python `math` module**
+            | **Functions and constants imported from Python `math` module**
 `($acos x)` | Return the arc cosine (measured in radians) of x.
 `($acosh x)` | Return the hyperbolic arc cosine (measured in radians) of x.
 `($asin x)` | Return the arc sine (measured in radians) of x.
@@ -100,7 +100,7 @@ Various functions | Various functions
 `($trunc x)` | Truncates x to the nearest integral toward 0.
 `($pi)` | The mathematical constant π = 3.141592..., to available precision.
 `($e)` | The mathematical constant e = 2.718281..., to available precision.
- | **Functions and constants imported from Python `string` module**
+               | **Functions and constants imported from Python `string` module**
 `($digits)` | The string `'0123456789'`.
 `($hexdigits)` | The string `'0123456789abcdefABCDEF'`.
 `($letters)` | The concatenation of the strings `lowercase` and `uppercase` described below.
