@@ -1,5 +1,5 @@
 
-                                | Various functions
+`                        ` | Various functions
 ------------- | :-------------
 `($__FILE__)` | Name of the current preprocessed file.
 `($__OUTPUT_FILE__)` | Name of the output file.
