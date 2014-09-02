@@ -24,8 +24,10 @@
 `($reduce function iterable[ initializer])` | Apply built-in function of two arguments cumulatively to the items of iterable, from left to right, so as to reduce the iterable to a single value.
 `($repr x)` | Return a string containing a printable representation of the argument.
 `($reversed list)` | Return a reversed list.
+`($re-split regex str)` | _Experimental_. Equality `filter( None, re.split( regex, str ))`.
 `($skip)` | _Experimental_. Skip the rest of a text.
 `($str x)` | Return a string containing a nicely printable representation of the argument.
+`($strlen str)` | Length of a string (without quotes).
 `($sum list [start])` | Sums `start` and the items of a list from left to right and returns the total. `start` defaults to `0`.
 `($unq str)` | Unquote a string.
  | **Functions imported from Python `operator` module**
