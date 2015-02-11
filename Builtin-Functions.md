@@ -19,7 +19,8 @@
 `($len list)` | Length of a list.
 `($list ...)` | Create a list of arguments.
 `($print ...)` | Print arguments to `<stdout>`.
-`($q str)` | Quote a string.
+`($q str)` | Quote a string `"str"`.
+`($qs str)` | Quote a string `'str'`.
 `($range end)`<br>`($range start end [step])` | Create a list containing arithmetic progression.
 `($reduce function iterable[ initializer])` | Apply built-in function of two arguments cumulatively to the items of `iterable`, from left to right, so as to reduce the `iterable` to a single value.
 `($repr x)` | Return a string containing a printable representation of the argument.
