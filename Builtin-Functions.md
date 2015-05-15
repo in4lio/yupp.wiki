@@ -7,6 +7,7 @@
 `($__TITLE__)` | Insert comment with file info.
 `($car list)` | Head of a list.
 `($cdr list)` | Tail of a list.
+`($crc32 str)` | Compute the CRC-32 of a string.
 `($dec a)` | Decrement `a - 1`.
 `($getslice seq start [end [step]])` | Slicing `seq[start:end:step]`.
 `($hex a)` | Convert an integer number to a hexadecimal numeral system.
