@@ -9,7 +9,7 @@
 `($cdr list)` | Tail of a list.
 `($chr x)` | Return a string of one character whose ASCII code is the integer `x`.
 `($cmp x y)` | Compare the two objects `x` and `y` and return an integer according to the outcome. The return value is negative if `x < y`, zero if `x == y` and strictly positive if `x > y`.
-`($crc32 s)` | Compute the CRC-32 of the string `s`.
+`($crc32 s)` | Compute the CRC-32 of a string.
 `($dec x)` | Decrement `x - 1`.
 `($getslice seq start [end [step]])` | Slicing `seq[start:end:step]`.
 `($hex x)` | Convert an integer number `x` to a hexadecimal numeral system.
