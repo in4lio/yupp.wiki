@@ -7,31 +7,37 @@
 `($__TITLE__)` | Insert comment with file info.
 `($car list)` | Head of a list.
 `($cdr list)` | Tail of a list.
-`($crc32 str)` | Compute the CRC-32 of a string.
-`($dec a)` | Decrement `a - 1`.
+`($chr x)` | Return a string of one character whose ASCII code is the integer `x`.
+`($cmp x y)` | Compare the two objects `x` and `y` and return an integer according to the outcome. The return value is negative if `x < y`, zero if `x == y` and strictly positive if `x > y`.
+`($crc32 s)` | Compute the CRC-32 of the string `s`.
+`($dec x)` | Decrement `x - 1`.
 `($getslice seq start [end [step]])` | Slicing `seq[start:end:step]`.
-`($hex a)` | Convert an integer number to a hexadecimal numeral system.
-`($inc a)` | Increment `a + 1`.
-`($index list val)` | Return the lowest index in the list of the first item whose value is `val`. Return `-1` on failure.
-`($rindex list val)` | Like `index` but find the highest index.
+`($hex x)` | Convert an integer number `x` to a hexadecimal numeral system.
+`($inc x)` | Increment `x + 1`.
+`($index list x)` | Return the lowest index in the list of the first item whose value is `x`. Return `-1` on failure.
+`($rindex list x)` | Like `index` but find the highest index.
 `($isatom x)` | Check the argument is an atom or late-bounded variable.
+`($isdigit s)` | Check that all characters in the string `s` are digits and there is at least one character.
 `($islist x)` | Check the argument is a list.
 `($lazy par)` | _Experimental_. Allow to get specific item of `__va_args__` or length of `__va_args__` in case `__va_args__` contains lambda.
 `($len list)` | Length of a list.
 `($list ...)` | Create a list of arguments.
+`($oct x)` | Convert an integer number to an octal string.
+`($ord x)` | Return an integer representing of the argument.
 `($print ...)` | Print arguments to `<stdout>`.
-`($q str)` | Quote a string `"str"`.
-`($qs str)` | Quote a string `'str'`.
+`($q s)` | Quote a string `"value"`.
+`($qs s)` | Quote a string `'value'`.
 `($range end)`<br>`($range start end [step])` | Create a list containing arithmetic progression.
 `($reduce function iterable[ initializer])` | Apply built-in function of two arguments cumulatively to the items of `iterable`, from left to right, so as to reduce the `iterable` to a single value.
 `($repr x)` | Return a string containing a printable representation of the argument.
 `($reversed list)` | Return a reversed list.
-`($re-split regex str)` | _Experimental_. Equality `filter( None, re.split( regex, str ))`.
+`($re-split regex s)` | _Experimental_. Equality `filter( None, re.split( regex, s ))`.
+`($round x [n])` | Return the floating point value `x` rounded to `n` digits after the decimal point.
 `($skip)` | _Experimental_. Skip the rest of a text.
 `($str x)` | Return a string containing a nicely printable representation of the argument.
-`($strlen str)` | Length of a string (without quotes).
+`($strlen s)` | Length of a string (without quotes).
 `($sum list [start])` | Sums `start` and the items of a list from left to right and returns the total. `start` defaults to `0`.
-`($unq str)` | Unquote a string.
+`($unq s)` | Unquote a string.
  | **Functions imported from Python `operator` module**
 `($add a b)` | Addition `a + b`.
 `($concat seq1 seq2)` | Concatenation `seq1 + seq2`.
