@@ -34,9 +34,11 @@
 `($re-split regex s)` | _Experimental_. Equality `filter( None, re.split( regex, s ))`.
 `($round x [n])` | Return the floating point value `x` rounded to `n` digits after the decimal point.
 `($skip)` | _Experimental_. Skip the rest of a text.
+`($SPACE)` | Steady SPACE character.
 `($str x)` | Return a string containing a nicely printable representation of the argument.
 `($strlen s)` | Length of a string (without quotes).
 `($sum list [start])` | Sums `start` and the items of a list from left to right and returns the total. `start` defaults to `0`.
+`($TAB)` | Steady TAB character.
 `($unq s)` | Unquote a string.
  | **Functions imported from Python `operator` module**
 `($add a b)` | Addition `a + b`.
