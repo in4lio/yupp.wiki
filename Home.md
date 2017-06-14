@@ -5,6 +5,7 @@
 * [Introduction](http://yup-py.blogspot.ru/p/intro.html)
 * [Built-in Functions](../blob/master/doc/builtin.md)
 * [Standard Library and others](../blob/master/lib/README.md)
+* [Macros in Python](../blob/master/doc/python.md)
 
 ### Resources
 
